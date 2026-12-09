@@ -1,13 +1,12 @@
 {
   "name": "deviantly",
   "displayName": "Deviantly",
-  "version": "1.0.1",
-  "description": "E-commerce, Print-on-Demand, and dropshipping product intelligence in Claude: discover rising products, audit niche saturation, compare opportunities, and analyze buyer intent and market trends.",
+  "version": "1.0.2",
+  "description": "Ecommerce product research in Claude for Shopify, Print-on-Demand, dropshipping and TikTok Shop sellers: find trending products, audit niche saturation, compare products and see winning hooks and creators.",
   "author": {
     "name": "Deviantly",
     "url": "https://deviantly.ai/claude"
   },
   "homepage": "https://deviantly.ai/claude",
-  "privacyPolicyUrl": "https://deviantly.ai/privacy",
   "license": "MIT"
 }
