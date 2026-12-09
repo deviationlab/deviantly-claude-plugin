@@ -1,6 +1,6 @@
 ---
-name: tiktok-shop-product-research
-description: Research what to sell on TikTok Shop, Shopify, Print-on-Demand or dropshipping with live Deviantly data. Use when the user asks what products are trending or going viral, what to sell next, for winning products, for low-competition product ideas, or about TikTok Shop best sellers, breakout spikes, viral videos or affiliate creators.
+name: ecommerce-product-research
+description: Research what to sell in e-commerce, Print-on-Demand, or dropshipping with live Deviantly market data. Use when the user asks what products are trending or rising, what to sell next, for winning product ideas, for low-competition niches, or for breakout demand spikes and top-performing product angles.
 ---
 
 1. Call `search` to find the endpoint for the question (`search` is free).
