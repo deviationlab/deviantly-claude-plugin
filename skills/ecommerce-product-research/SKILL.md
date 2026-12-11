@@ -7,4 +7,4 @@ description: Research what to sell online with live Deviantly trend data across 
 2. Call `execute` once, combining every query needed in a single function (one call = one daily lookup, up to 8 `deviantly.request()` calls per `execute`).
 3. To show products, call `deviantly_render_ideas_widget` with the `idea_ids` from step 2. Do not call more than one widget per reply.
 4. Answer in 3-5 sentences: the best pick and why (growth, saturation, buy intent), one risk, and one next question the user can ask.
-5. If the result says the daily limit was reached, tell the user plainly and link https://deviantly.ai/pricing. Do not retry.
+5. If the result says the daily limit was reached, tell the user plainly and suggest upgrading their Deviantly plan. Do not retry.

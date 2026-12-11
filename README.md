@@ -1,10 +1,8 @@
 # Deviantly for Claude
 
-<img src=".claude-plugin/icon.png" width="84" alt="Deviantly logo">
-
 **Find trending ecommerce products before the market gets crowded.**
 
-Deviantly brings live product demand, short-form video and creator signals into Claude for Shopify sellers, Print-on-Demand sellers, dropshippers and affiliates, across Shopify, POD, dropshipping and TikTok Shop.
+Deviantly brings live product demand, short-form video and creator signals into Claude for Shopify sellers, Print-on-Demand sellers, dropshippers and affiliates, across Shopify, Print-on-Demand, dropshipping and TikTok Shop.
 
 [Website](https://deviantly.ai) · [Open the app](https://app.deviantly.ai) · [Plans](https://deviantly.ai/pricing) · [Docs](https://mcp.deviantly.ai/docs) · [Support](https://deviantly.ai/claude/support) · [Privacy](https://deviantly.ai/privacy)
 
@@ -28,38 +26,24 @@ Deviantly brings live product demand, short-form video and creator signals into 
 
 Shopify sellers, Print-on-Demand sellers, dropshippers, ecommerce brands, agencies, and affiliate creators.
 
-## Get started
+## How to use
 
-Add the plugin, then connect Deviantly from the plugin's Connectors tab and sign in with your Deviantly account (OAuth). Free accounts include 5 data lookups per day, reset at 00:00 UTC; see https://deviantly.ai/pricing for higher limits.
-
-### Claude Code
-
-Install from the marketplace:
-
-```bash
-/plugin install deviantly --marketplace deviationlab/deviantly-claude-plugin
-```
-
-Or test locally from a cloned repo:
-
-```bash
-claude --plugin-dir ./deviantly-claude-plugin
-```
-
-Then run `/mcp` inside Claude Code, select **deviantly**, and complete OAuth sign-in in your browser.
+1. Enable **Deviantly** in Claude's Plugins or Connectors view and sign in with your Deviantly account via OAuth.
+2. Free accounts include 5 data lookups per day, resetting at 00:00 UTC; see [Plans](https://deviantly.ai/pricing) for higher limits.
+3. Ask any product, niche, or saturation question in plain language.
 
 ## Good to know
 
-- Product and market data focuses on US ecommerce trends across Shopify, POD, dropshipping, and TikTok Shop.
+- Product and market data focuses on US ecommerce trends across Shopify, Print-on-Demand, dropshipping, and TikTok Shop.
 - Sales, revenue, and saturation numbers are estimates; no score guarantees sales.
 - `search` and `docs` calls are free; `execute` queries count toward your daily lookup limit.
 
 ## Data and privacy
 
-- **Zero local code execution**: This plugin contains only Markdown skills and JSON configuration—no binaries, shell scripts, or hardcoded API keys.
-- **Hosted MCP server**: The plugin connects to the Deviantly MCP server at `https://mcp.deviantly.ai/mcp`. It reads trend, product, video and creator data available to your Deviantly account and sends your research questions to that server.
-- **Read-only research**: Research tools are read-only; the only write action is an optional feedback report. The plugin stores nothing itself and does not access your Claude files, email or other accounts.
-- Docs: https://mcp.deviantly.ai/docs · Support: https://deviantly.ai/claude/support · Privacy: https://deviantly.ai/privacy
+- **Zero local code execution**: This plugin contains only Markdown skills and JSON configuration—no binaries, scripts, or hardcoded API keys.
+- **Hosted service**: The plugin connects to the Deviantly service via OAuth. It reads trend, product, video and creator data available to your Deviantly account and sends your research questions to that service.
+- **Read-only research**: Research tools are read-only; the only write action is an optional user-initiated feedback report. The plugin stores nothing itself and does not access your Claude files, email or other accounts.
+- [Privacy Policy](https://deviantly.ai/privacy) · [Support](https://deviantly.ai/claude/support)
 
 ## License
 
