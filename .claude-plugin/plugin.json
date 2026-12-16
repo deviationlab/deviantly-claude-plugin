@@ -1,15 +1,13 @@
 {
   "name": "deviantly",
-  "displayName": "Deviantly: Ecommerce Product Research for Dropshipping & Print on Demand",
-  "version": "1.0.4",
+  "displayName": "Deviantly",
+  "version": "1.0.5",
   "description": "Find trending products and what to sell for dropshipping, print on demand (print-on-demand, POD), Shopify and TikTok Shop affiliate stores: winning and viral product ideas, low-competition niches, niche saturation audits, product comparisons, winning hooks and creators. Ecommerce product research with live data.",
   "author": {
     "name": "Deviantly",
     "url": "https://deviantly.ai/claude"
   },
   "homepage": "https://deviantly.ai/claude",
-  "privacyPolicyUrl": "https://deviantly.ai/privacy",
-  "termsOfServiceUrl": "https://deviantly.ai/terms",
   "license": "MIT",
   "keywords": [
     "ecommerce",
