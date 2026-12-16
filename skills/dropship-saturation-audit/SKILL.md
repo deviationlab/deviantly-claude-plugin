@@ -1,6 +1,6 @@
 ---
 name: dropship-saturation-audit
-description: Check whether a dropshipping or ecommerce product or niche is still worth entering. Use when the user asks if a product is saturated, too late, still rising or peaking, wants to compare 2-3 products, or asks what buyers are saying about it.
+description: Check whether a dropshipping, ecommerce or affiliate product or niche is still worth entering. Use when the user asks if a product is saturated, too late, still rising or peaking, about niche saturation or competition, wants to compare 2-3 products, or asks what buyers are saying about it.
 ---
 
 1. Call `search` (free), then one `execute` call for the product's lifecycle state, saturation, sales trend, and buyer comments.

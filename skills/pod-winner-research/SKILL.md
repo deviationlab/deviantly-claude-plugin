@@ -1,6 +1,6 @@
 ---
 name: pod-winner-research
-description: Find winning Print-on-Demand designs and niches. Use when the user sells POD (t-shirts, hoodies, mugs, tumblers, posters, signs) and asks which designs are trending, which niches are emerging, or which POD ideas have low competition before a holiday or season.
+description: Find winning print on demand (POD, Print-on-Demand) designs and niches. Use when the user sells POD t-shirts, hoodies, mugs, tumblers, posters or signs and asks which designs are trending, what to print, which niches are emerging, or which POD ideas have low competition before a holiday or season.
 ---
 
 1. Call `search` (free), then one `execute` call on the POD trending-ideas endpoint (`/v1/pod-dropship/trending-ideas` with `mode: "pod"`), filtered by the product type (`carrier`) and season/query the user named.

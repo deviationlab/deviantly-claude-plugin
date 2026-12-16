@@ -1,12 +1,30 @@
 {
   "name": "deviantly",
-  "displayName": "Deviantly",
-  "version": "1.0.3",
-  "description": "Ecommerce product research in Claude for Shopify, Print-on-Demand, dropshipping and TikTok Shop sellers: find trending products, audit niche saturation, compare products and see winning hooks and creators.",
+  "displayName": "Deviantly: Ecommerce Product Research for Dropshipping & Print on Demand",
+  "version": "1.0.4",
+  "description": "Find trending products and what to sell for dropshipping, print on demand (print-on-demand, POD), Shopify and TikTok Shop affiliate stores: winning and viral product ideas, low-competition niches, niche saturation audits, product comparisons, winning hooks and creators. Ecommerce product research with live data.",
   "author": {
     "name": "Deviantly",
     "url": "https://deviantly.ai/claude"
   },
   "homepage": "https://deviantly.ai/claude",
-  "license": "MIT"
+  "privacyPolicyUrl": "https://deviantly.ai/privacy",
+  "termsOfServiceUrl": "https://deviantly.ai/terms",
+  "license": "MIT",
+  "keywords": [
+    "ecommerce",
+    "product-research",
+    "dropshipping",
+    "print-on-demand",
+    "pod",
+    "trending-products",
+    "winning-products",
+    "viral-products",
+    "niche-saturation",
+    "low-competition",
+    "what-to-sell",
+    "shopify",
+    "tiktok-shop",
+    "affiliate"
+  ]
 }

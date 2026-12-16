@@ -1,6 +1,6 @@
 ---
 name: ecommerce-product-research
-description: Research what to sell online with live Deviantly trend data across Shopify, Print-on-Demand, dropshipping and TikTok Shop. Use when the user asks what products are trending or going viral, what to sell next, for winning products or low-competition product ideas, about breakout demand spikes, or which creators and videos are driving a product.
+description: Research what to sell online with live Deviantly data across Shopify, print on demand (POD), dropshipping and TikTok Shop. Use when the user asks what to sell, what products are trending or going viral, for winning or viral products, low-competition product ideas, breakout demand spikes, or which creators, affiliates and videos are driving a product.
 ---
 
 1. Call `search` to find the endpoint for the question (`search` is free).
